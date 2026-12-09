@@ -77,5 +77,5 @@ Ayarlar ve çalışan sayaçlar exe'nin yanındaki `Countdown.json` dosyasında 
 
 ## Telif
 
-© 2026 Ekardis. Tüm hakları saklıdır.
-Bu yazılım Ekardis tarafından yazılmıştır. İzinsiz kopyalanamaz, çoğaltılamaz, dağıtılamaz ve satılamaz.
+© 2026 Virecus. Tüm hakları saklıdır.
+Bu yazılım Virecus tarafından yazılmıştır. İzinsiz kopyalanamaz, çoğaltılamaz, dağıtılamaz ve satılamaz.
