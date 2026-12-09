@@ -1,4 +1,4 @@
-# Countdown v1.0
+# Countdown v1.1
 
 Ekranın üstünde duran, çoklu geri sayım penceresi (Windows).
 

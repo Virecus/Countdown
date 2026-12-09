@@ -1,4 +1,4 @@
-// Countdown v1.0
+// Countdown v1.1
 // © 2026 Ekardis. Tüm hakları saklıdır.
 // Bu yazılım Ekardis tarafından yazılmıştır. İzinsiz kopyalanamaz, çoğaltılamaz, dağıtılamaz ve satılamaz.
 
@@ -21,7 +21,7 @@ namespace Countdown
     static class AppInfo
     {
         public const string Name = "Countdown";
-        public const string Version = "1.0";   // yeni surumde bunu ve GitHub etiketini (v1.1 gibi) artirin
+        public const string Version = "1.1";   // yeni surumde bunu ve GitHub etiketini (v1.1 gibi) artirin
         public const string Author = "Ekardis";
         public const string Copyright = "© 2026 Ekardis. Tüm hakları saklıdır.";
         public const string Notice = "Bu yazılım Ekardis tarafından yazılmıştır. Tüm hakları saklıdır. İzinsiz kopyalanamaz, çoğaltılamaz, dağıtılamaz ve satılamaz.";

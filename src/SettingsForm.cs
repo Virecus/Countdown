@@ -1,4 +1,4 @@
-// Countdown v1.0
+// Countdown v1.1
 // © 2026 Ekardis. Tüm hakları saklıdır.
 // Bu yazılım Ekardis tarafından yazılmıştır. İzinsiz kopyalanamaz, çoğaltılamaz, dağıtılamaz ve satılamaz.
 
