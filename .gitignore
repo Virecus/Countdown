@@ -1,0 +1,19 @@
+# Derleme ciktilari (exe GitHub Releases'e yuklenir, depoya degil)
+*.exe
+*.exe.new
+*.exe.old
+bin/
+obj/
+.vs/
+
+# Kullanici ayarlari (lisans kodu icerir)
+Countdown.json
+KOSayac.json
+
+# Ornek ekran goruntuleri (baska programa ait)
+docs/
+
+.DS_Store
+
+# IDE
+.idea/
