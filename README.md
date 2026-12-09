@@ -1,6 +1,6 @@
 # Countdown v1.0
 
-Knight Online oynarken ekranın üstünde duran, çoklu geri sayım penceresi (Windows).
+Ekranın üstünde duran, çoklu geri sayım penceresi (Windows).
 
 ## Derleme (Windows)
 
@@ -49,7 +49,6 @@ Notlar:
 ## Lisans
 
 - Program her açılışta lisans kodunu şu listeden kontrol eder:
-  `https://raw.githubusercontent.com/v1rtech/v1rtvbox/refs/heads/master/Countdown/countdown_license_registry.json`
 - Kod `licence_code` alanıyla eşleşmeli; `started_at` ile `deadline_at` arasında olmalı. Tarih kontrolünde bilgisayar saati değil, sunucunun saati kullanılır.
 - İlk girişte kod istenir ve kaydedilir; sonraki açılışlarda otomatik kontrol edilir. Geçersiz/süresi dolmuşsa kod yeniden istenir.
 - İnternet yoksa program açılmaz (`License.cs` → `OfflineGraceDays = 0`; örneğin 3 yapılırsa son başarılı kontrolden sonra 3 gün çevrimdışı açılabilir).
@@ -72,7 +71,7 @@ Ayarlar ve çalışan sayaçlar exe'nin yanındaki `Countdown.json` dosyasında 
 
 ## Notlar
 
-- Pencerenin oyunun üstünde görünmesi için Knight Online **pencere modu** veya **çerçevesiz tam ekran** modunda olmalıdır.
+- Pencerenin oyunun üstünde görünmesi için **pencere modu** veya **çerçevesiz tam ekran** modunda olmalıdır.
 - **Kısayollar:** önce Windows'un normal kısayol sistemi denenir. Tuş başka bir programda kayıtlıysa (Discord, NVIDIA/AMD, klavye/mouse yazılımı vb.) Countdown o tuşu klavyeyi dinleyerek yine yakalar; tuş engellenmez, diğer programa da gider. Artık "bazı kısayollar alınamadı" uyarısı çıkmaz.
 - Oyun yönetici olarak çalışıyorsa, Windows yönetici olmayan programların oyun penceresindeki tuşları dinlemesine izin vermez. Bu durumda sağ tık → **Yönetici olarak yeniden başlat** (veya exe'ye sağ tık → Yönetici olarak çalıştır).
 
