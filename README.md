@@ -67,7 +67,7 @@ Notlar:
 - **Ses:** uyarı sesi ve bitiş sesi ayrı ayrı seçilir, "Dinle" ile denenir. Seçenekler: programın kendi 8 sesi (kısa bip, üçlü bip, dijital saat alarmı, hızlı alarm, ding-dong, melodi, yükselen ton, siren), Windows'un hazır sesleri (Alarm01…10, Ring01…10 vb.) veya kendi .wav dosyanız.
 - **Genel:** üstüne tıklayınca başlatma, konum kilidi, kısayollar, lisans bilgisi.
 
-Ayarlar ve çalışan sayaçlar exe'nin yanındaki `Countdown.json` dosyasında saklanır. Eski `KOSayac.json` varsa ilk açılışta otomatik okunur.
+Ayarlar ve çalışan sayaçlar exe'nin yanındaki `Countdown.json` dosyasında saklanır. 
 
 ## Notlar
 
